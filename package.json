@@ -64,7 +64,7 @@
     "@fastify/multipart": "^9.4.0",
     "@modelcontextprotocol/sdk": "1.32.1",
     "appium-ios-device": "^3.1.21",
-    "cron-parser": "^5.10.0",
+    "cron-parser": "^5.11.0",
     "drizzle-orm": "^0.45.2",
     "exiftool-vendored.pl": "13.59.2",
     "fastify": "^5.12.7",
